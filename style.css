@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#2e8b57;
+    font-family:Arial,sans-serif;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+#game{
+    margin-top:10px;
+}
+
+#road{
+    width:350px;
+    height:650px;
+    background:#444;
+    border-left:8px solid white;
+    border-right:8px solid white;
+    position:relative;
+    overflow:hidden;
+}
+
+.line{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    width:8px;
+    height:80px;
+    background:white;
+}
+
+.l1{top:-80px;}
+.l2{top:60px;}
+.l3{top:200px;}
+.l4{top:340px;}
+.l5{top:480px;}
+
+#player,
+#enemy{
+    position:absolute;
+    width:55px;
+    height:95px;
+}
+
+#player{
+    bottom:20px;
+    left:148px;
+    transform: rotate(180deg);
+}
+
+#enemy{
+    top:-120px;
+    left:148px;
+}
+
+#player img,
+#enemy img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+#score{
+    position:absolute;
+    top:10px;
+    left:10px;
+    color:yellow;
+    font-size:28px;
+    font-weight:bold;
+    z-index:100;
+}
+
+#controls{
+    width:350px;
+    display:flex;
+    justify-content:space-between;
+    margin-top:15px;
+}
+
+#controls button{
+    width:160px;
+    height:55px;
+    font-size:22px;
+    border:none;
+    border-radius:10px;
+    background:#2196F3;
+    color:white;
+}
